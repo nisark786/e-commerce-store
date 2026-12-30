@@ -11,3 +11,7 @@ A marketplace project inspired by Amazon and Flipkart, with Astro + SolidJS on t
 5. Deliver vertical slices: catalog and seller onboarding, discovery, cart, inventory reservation, checkout, orders, fulfillment, returns, and reconciliation; prioritize by validated user needs.
 
 No application framework, database, payment provider or deployment environment has been provisioned yet. No credentials belong in this public repository.
+
+## Autonomous implementation
+
+Open this repository in Antigravity or Claude Code and invoke `/marketplace-orchestrator` (or ask it to read and execute `docs/plan/MASTER_PLAN.md` if slash discovery is unavailable). Start/resume from `docs/plan/PROGRESS.md`. The plan defines 16 phases, delegated defaults, tests and release boundaries. It targets a fully functional local sandbox release candidate; live production requires owner approval.
